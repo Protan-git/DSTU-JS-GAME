@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="game.css">
+    <title>ПОЛЕ ЧУДЕС</title>
+</head>
+
+<body>
+
+    <div id='namemodal' class='namemodal'>
+        <div class='background'>
+            <input type='text' id="nameinput" class='nameinput' placeholder="Введите имя">
+        </div>
+    </div>
+    <div class="buttons" id='buttons'>
+        <button id="start" class="startButton" onclick="startgame()">НОВАЯ ИГРА</button>
+        <button id="stop" class="stopButton">ПРИОСТАНОВИТЬ ИГРУ</button>
+        <button id="end" class="endButton" onclick="endgame()">ЗАВЕРШИТЬ ИГРУ</button>
+        <button id="records-btn" class="recordsButton" onclick="toggleLeaderboard(true)">Таблица рекордов</button>
+    </div>
+    <div class='question' id="question"></div>
+    <div class='answer' id="answer"></div>
+    <div id='timer' class="timer"></div>
+    <div id="keyboard" class='keyboard'></div>
+    <div id="leaderboard-modal" class="modal-overlay" style="display: none;">
+        <div class="modal-content">
+            <h2>Таблица рекордов</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Имя</th>
+                        <th>Очки</th>
+                        <th>Время</th>
+                    </tr>
+                </thead>
+                <tbody id="records-body"></tbody>
+            </table>
+            <button class="close-btn" onclick="toggleLeaderboard(false)">Закрыть</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+
+</body>
+
+</html>
